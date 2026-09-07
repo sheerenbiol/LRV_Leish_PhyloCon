@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/740918309.svg)](https://doi.org/10.5281/zenodo.22638918)
+
 # Code and data files related to co-phylogenetic analysis of Leishmania parasitesthe Leishmania-LRV symbiosis
 
 This repo contains scripts and data files related to the study of co-evolutionary history of *Leishmania* parasites and their LRV viruses.
