@@ -1,5 +1,4 @@
-[![DOI](https://doi.org/10.5281/zenodo.22638918.svg)](https://doi.org/10.5281/zenodo.22638918)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22638918.svg)](https://doi.org/10.5281/zenodo.22638918)
 
 # Code and data files related to co-phylogenetic analysis of Leishmania parasitesthe Leishmania-LRV symbiosis
 
